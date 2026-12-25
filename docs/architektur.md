@@ -253,3 +253,42 @@ Die Trennung zwischen öffentlichen und privaten
 Daten ist damit keine von mir neu eingeführte
 Architektur, sondern eine vorhandene Grundlage,
 die ich weiterverwendet und ausgebaut habe.
+
+## Systemarchitektur
+
+```mermaid
+flowchart TB
+    subgraph Client["Benutzeroberflächen"]
+        Visitor["Öffentliche Website"]
+        AdminUI["Geschützte Verwaltung"]
+    end
+
+    subgraph Application["PHP-Anwendung"]
+        Pages["Öffentliche PHP-Seiten<br/>und gemeinsame Funktionen"]
+        Wiki["Wissenscenter<br/>und Artikeldarstellung"]
+        Admin["Administrationsfunktionen"]
+        Interfaces["Schnittstellen<br/>und strukturierte Daten"]
+    end
+
+    subgraph Storage["Private Datenhaltung"]
+        DB[("MariaDB<br/>Artikel, Personen, Kontaktanfragen")]
+        JSON["JSON-Dateien<br/>Starttermine, News, Benutzer"]
+    end
+
+    Visitor --> Pages
+    Visitor --> Wiki
+    AdminUI --> Admin
+
+    Pages --> DB
+    Pages --> JSON
+    Wiki <--> DB
+    Admin <--> DB
+    Admin <--> JSON
+
+    Pages --> Interfaces
+    Wiki --> Interfaces
+```
+
+Das Diagramm zeigt die grundlegenden logischen Zusammenhänge
+der Website. Es stellt weder die vollständige Verzeichnisstruktur
+noch sämtliche technischen Schnittstellen dar.
