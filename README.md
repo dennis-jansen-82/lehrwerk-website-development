@@ -48,12 +48,21 @@ schrittweise erweitert und angepasst.
 
 ## Dokumentation
 
-Die Dokumentation wird nach und nach ergänzt.
+Dieses Repository enthält folgende Dokumentationen:
 
 - [Entstehung und erste Entwicklungsschritte](docs/entstehung.md)
+- [Technische Architektur](docs/architektur.md)
+- [Datenhaltung mit JSON und MariaDB](docs/datenhaltung.md)
+- [Entwicklung des Wissenscenters](docs/wissenscenter.md)
+- [Sicherheit und Datenschutz](docs/sicherheit.md)
+- [Persönliche Erfahrungen aus der Entwicklung](docs/erfahrungen.md)
+- [Entwicklungschronik](CHANGELOG.md)
 
-Weitere technische Themen wie Architektur, Datenhaltung,
-Sicherheit und Wissenscenter können später folgen.
+Die Dokumentation beschreibt die Entwicklung der Website,
+technische Entscheidungen und persönliche Erfahrungen.
+
+Sie stellt keine vollständige technische Dokumentation
+des produktiven Systems dar.
 
 ## Website
 
@@ -66,12 +75,7 @@ Die öffentlich erreichbare Website:
 Die Website und ihre Inhalte gehören zur Lehrwerk GmbH.
 
 Dieses Repository ist eine persönliche Dokumentation
-meiner Entwicklungsarbeit und kein offizielles
-GitHub-Repository der Lehrwerk GmbH.
-
-Es enthält keinen vollständigen Quellcode der Website
-und keine internen Zugangsdaten oder vertraulichen
-Betriebsinformationen.
+meiner Entwicklungsarbeitnformationen.
 
 Die Arbeit anderer Beteiligter wird entsprechend
-ihrer jeweiligen Beiträge berücksichtigt.# lehrwerk-website-development
+ihrer jeweiligen Beiträge berücksichtigt.
