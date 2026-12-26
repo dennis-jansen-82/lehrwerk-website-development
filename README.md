@@ -48,7 +48,7 @@ schrittweise erweitert und angepasst.
 
 ## Dokumentation
 
-Dieses Repository enthält folgende Dokumentationen:
+Dieses Repository dokumentiert die technische Entwicklung, getroffene Entscheidungen und persönliche Erfahrungen rund um die Website:
 
 - [Entstehung und erste Entwicklungsschritte](docs/entstehung.md)
 - [Technische Architektur](docs/architektur.md)
@@ -58,11 +58,7 @@ Dieses Repository enthält folgende Dokumentationen:
 - [Persönliche Erfahrungen aus der Entwicklung](docs/erfahrungen.md)
 - [Entwicklungschronik](CHANGELOG.md)
 
-Die Dokumentation beschreibt die Entwicklung der Website,
-technische Entscheidungen und persönliche Erfahrungen.
-
-Sie stellt keine vollständige technische Dokumentation
-des produktiven Systems dar.
+*Hinweis: Diese Dokumentation stellt keine vollständige Systembeschreibung der produktiven Umgebung dar.*
 
 ## Website
 
@@ -72,10 +68,6 @@ Die öffentlich erreichbare Website:
 
 ## Hinweise
 
-Die Website und ihre Inhalte gehören zur Lehrwerk GmbH.
+Die Website und ihre Inhalte sind Eigentum der Lehrwerk GmbH. Dieses Repository dient ausschließlich als persönliche Dokumentation meiner Entwicklungsarbeit. Die Vorarbeiten und Beiträge anderer Beteiligter werden entsprechend gewürdigt.
 
-Dieses Repository ist eine persönliche Dokumentation
-meiner Entwicklungsarbeitnformationen.
-
-Die Arbeit anderer Beteiligter wird entsprechend
-ihrer jeweiligen Beiträge berücksichtigt.
+Die Dokumentation in diesem Repository steht unter der Lizenz [CC BY-NC 4.0](LICENSE).

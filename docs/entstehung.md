@@ -71,3 +71,8 @@ Vorgängers sind jedoch bis heute in der Kontaktlösung enthalten.
 Für mich gehört auch das zur Weiterentwicklung bestehender
 Software: Nicht jede gute Idee muss neu erfunden werden,
 nur weil sich die technische Umsetzung verändert.
+
+## Weiterführende Kapitel
+
+- Wie sich die übernommene Struktur technisch weiterentwickelt hat, beschreibt die [Technische Architektur](architektur.md).
+- Welche ersten Sicherheitsmaßnahmen auf Basis der Übergabenotizen umgesetzt wurden, steht unter [Sicherheit und Datenschutz](sicherheit.md).
