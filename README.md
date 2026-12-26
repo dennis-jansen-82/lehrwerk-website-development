@@ -66,6 +66,9 @@ Die öffentlich erreichbare Website:
 
 [Lehrwerk GmbH](https://lehrwerk.de/)
 
+## Feedback & Austausch
+Allgemeine Fragen zu Architektur-Doku, JSON/MariaDB-Mischbetrieb oder Entwicklungstagebüchern gerne in den [Discussions meines Profils](https://github.com/dennis-jansen-82/dennis-jansen-82/discussions) stellen. Für Anfragen zur Lehrwerk GmbH selbst gilt die offizielle Website.
+
 ## Hinweise
 
 Die Website und ihre Inhalte sind Eigentum der Lehrwerk GmbH. Dieses Repository dient ausschließlich als persönliche Dokumentation meiner Entwicklungsarbeit. Die Vorarbeiten und Beiträge anderer Beteiligter werden entsprechend gewürdigt.
